@@ -5,4 +5,6 @@
     <string name="btn_access">使用状況アクセスの設定を開く</string>
     <string name="btn_bf24">過去24時間</string>
     <string name="btn_bf7d">過去7日間</string>
+    <string name="btn_reload">更新</string>
+    <string name="btn_copyres">結果をコピー（チャットに貼る用）</string>
 </resources>

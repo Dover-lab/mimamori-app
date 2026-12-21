@@ -99,12 +99,12 @@ class MainActivity : Activity() {
         root.addView(rangeRow)
 
         root.addView(Button(this).apply {
-            text = "更新"
+            text = getString(R.string.btn_reload);
             setOnClickListener { refresh() }
         })
 
         root.addView(Button(this).apply {
-            text = "結果をコピー（チャットに貼る用）"
+            text = getString(R.string.btn_copyres);
             setOnClickListener { copyReport() }
         })
 
