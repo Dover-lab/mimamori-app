@@ -63,7 +63,7 @@ class MainActivity : Activity() {
         }
 
         root.addView(TextView(this).apply {
-            text = "見守り Phase 0：使用状況の検証 v0.2"
+            text = getString(R.String.tv_title);
             textSize = 20f
             typeface = Typeface.DEFAULT_BOLD
         })
@@ -75,7 +75,7 @@ class MainActivity : Activity() {
         root.addView(statusText)
 
         root.addView(Button(this).apply {
-            text = "使用状況アクセスの設定を開く"
+            text = getString(R.String.btn_access);
             setOnClickListener { openUsageAccessSettings() }
         })
 
