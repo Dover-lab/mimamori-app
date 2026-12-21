@@ -1,0 +1,22 @@
+name = "mimamori-server"
+main = "src/worker.js"
+compatibility_date = "2026-12-21"
+
+# Judge inactivity once an hour.
+[triggers]
+crons = ["0 * * * *"]
+
+[vars]
+ALERT_HOURS = "24"
+STRONG_HOURS = "48"
+TEST_MODE = "0"
+# For a same-day check, temporarily set ALERT_HOURS="1", STRONG_HOURS="3",
+# TEST_MODE="1", deploy, and watch the LINE message arrive.
+
+[[kv_namespaces]]
+binding = "MIMAMORI_KV"
+# Fill in after: wrangler kv namespace create MIMAMORI_KV
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# Secrets are set with `wrangler secret put <NAME>`, never committed:
+#   SHARED_SECRET, LINE_CHANNEL_TOKEN, LINE_CHANNEL_SECRET
