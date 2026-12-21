@@ -63,7 +63,7 @@ class MainActivity : Activity() {
         }
 
         root.addView(TextView(this).apply {
-            text = getString(R.String.tv_title);
+            text = getString(R.string.tv_title);
             textSize = 20f
             typeface = Typeface.DEFAULT_BOLD
         })
@@ -75,7 +75,7 @@ class MainActivity : Activity() {
         root.addView(statusText)
 
         root.addView(Button(this).apply {
-            text = getString(R.String.btn_access);
+            text = getString(R.string.btn_access);
             setOnClickListener { openUsageAccessSettings() }
         })
 
@@ -83,14 +83,14 @@ class MainActivity : Activity() {
             orientation = LinearLayout.HORIZONTAL
         }
         rangeRow.addView(Button(this).apply {
-            text = "過去24時間"
+            text = getString(R.string.btn_bf24);
             setOnClickListener {
                 rangeDays = 1
                 refresh()
             }
         }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         rangeRow.addView(Button(this).apply {
-            text = "過去7日間"
+            text = getString(R.string.btn_bf7d);
             setOnClickListener {
                 rangeDays = 7
                 refresh()

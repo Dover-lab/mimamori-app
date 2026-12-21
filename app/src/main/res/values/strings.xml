@@ -3,4 +3,6 @@
     <string name="app_name">見守り Phase 0</string>
     <string name="tv_title">見守り Phase 0：使用状況の検証 v0.2</string>
     <string name="btn_access">使用状況アクセスの設定を開く</string>
+    <string name="btn_bf24">過去24時間</string>
+    <string name="btn_bf7d">過去7日間</string>
 </resources>
